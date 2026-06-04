@@ -1,0 +1,12 @@
+./select10.sh
+
+python3 make_ensemble.py --reFile reynolds_10_samples.txt
+
+python3 make_ensemble.py --reFile reynolds_10_samples.txt --submit
+
+
+python3 make_ensemble.py --reFile reynolds_N_samples.txt --ensembleDir ./ensemble_1500_2500
+
+
+Find out what was run.
+python scan_bp5_timesteps.py --ensembleDir ./ensemble
